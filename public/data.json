@@ -2,7 +2,7 @@
   "$comment": "The one file that holds the site's content. Schema: docs/DATA.md. Text can be a plain string or {\"en\": ..., \"ru\": ...}. \"placeholder\": true marks something not decided yet: the site shows it with a dashed TODO badge, the app card feed leaves it out.",
 
   "site": {
-    "url": "https://foxyz.ru",
+    "url": "https://foxyz1302.github.io",
     "title": "Foxyz",
     "theme": "sumi",
     "description": {

@@ -46,15 +46,12 @@ npm run preview    # serves dist/ to check the build
 ## Publish
 
 Push to `main`. The workflow in `.github/workflows/deploy.yml` builds the
-site and publishes it to GitHub Pages; it also rebuilds daily and has a
-"Run workflow" button in the Actions tab.
+site and publishes it to <https://foxyz1302.github.io/>; it also rebuilds
+daily and has a "Run workflow" button in the Actions tab.
 
-One-time switch (not done yet): repo **Settings → Pages → Build and
-deployment → Source: GitHub Actions**. Until then Pages keeps serving the
-files of the branch as they are. After switching, check that the custom
-domain is still set in Settings → Pages and tick **Enforce HTTPS** once the
-certificate is issued. `public/CNAME` holds the domain too; when the domain
-changes, edit it and `site.url` in `data.json`.
+Pages is set to **Settings → Pages → Build and deployment → Source: GitHub
+Actions**. The public address is `site.url` in `public/data.json`. A custom
+domain is set in Settings → Pages, not with a `CNAME` file.
 
 ## Card feed and embed
 
@@ -66,7 +63,7 @@ changes, edit it and `site.url` in `data.json`.
   `/embed.js` inserts it with automatic height:
 
   ```html
-  <script src="https://foxyz.ru/embed.js" data-app="starsync" async></script>
+  <script src="https://foxyz1302.github.io/embed.js" data-app="starsync" async></script>
   ```
 
 Details, the Dart example and caching rules: [docs/CARD-FEED.md](docs/CARD-FEED.md).
